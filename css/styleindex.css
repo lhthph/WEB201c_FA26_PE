@@ -1,0 +1,262 @@
+*{
+    box-sizing: border-box;
+       font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 61, 0);
+}
+.h-logo{
+    display: flex;
+    justify-content: flex-start;
+    margin: 10px 50px;
+}
+.h-logo img{
+   width: 20%;
+}
+.h-menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 70px;
+}
+.h-menu ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.h-menu ul li{
+    list-style: none;
+}
+.h-menu ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+}
+.banner{
+    background-color: rgb(80, 80, 80)
+    ;
+    position: relative;
+    height:400px ;
+}
+.banner img{
+    opacity: 50%;
+    height: 400px;
+}
+.b-text{
+    position: absolute;
+    left: 13%;
+    top: 10%;
+}
+.b-text > h2{
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+.b-text > p{
+    color: white;
+    line-height: 25px;
+    margin-bottom: 50px;
+   
+}
+.b-text > a{
+    background-color: rgb(230, 161, 78);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 11px;
+    text-decoration: none;
+    color: black
+    ;
+    font-weight: bold;
+}
+.m1-container{
+    display: flex;
+    flex-direction: column;
+    margin: 0 100px;
+
+}
+.m1-h{
+    width: 100%;
+    text-align: center;
+    color: rgb(0, 87, 0);
+    margin: 25px 0;
+}
+.m1-content{
+    display: flex;
+    gap: 20px;
+}
+.m1-card{
+    border-radius: 7px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: rgb(255, 248, 237);
+  width: 30%;
+
+}
+.m1-card > img{
+    width: 100%;
+    margin-top: 0;
+
+}
+.m1-card-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.m1-card-text > h3{
+    color: rgb(0, 90, 0);
+    margin: 10px;
+    text-align: center;
+}
+.m1-card-text > p{
+  text-align: center;
+  font-size: 12px;
+  line-height: 20px;
+  margin: 0 10px;
+}
+.m1-card-text > span{
+    font-weight: bold;
+    color: rgb(230, 161, 78);
+    text-align: center;
+    width: 100%;
+    margin: 10px 0;
+
+
+}
+.m1-card-text > a{
+    text-decoration: none;
+    background-color: rgb(0, 61, 0);
+    border-radius:30px;
+    color: white;
+    padding: 7px 0;
+    width: 100px;
+    text-align: center;
+    font-size: 10px;
+    margin-bottom: 20px;
+}
+.m2-container{
+    background-color: rgb(255, 248, 237);
+    padding-top: 30px;
+    margin-top: 40px;
+    padding-bottom: 10px;
+}
+.main2{
+    margin-bottom: 30px;
+}
+.m2-h{
+    text-align: center;
+    color: rgb(0, 61, 0);
+}
+.m2-content{
+    margin: 50px 250px;
+}
+.m2-text{
+    display: flex;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.288);
+    margin-bottom: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.m2-text > div > h3{
+    color: rgb(1, 90, 1);
+}
+.m2-text > span{
+    color: rgb(226, 145, 46);
+    font-weight: bold;
+}
+.main3{
+    margin: 40px 0;
+}
+.m3-container{
+    margin: 0 100px;
+}
+.m3-content{
+    display: flex;
+    gap: 30px;
+}
+.m3-img{
+    flex: 4;
+}
+.m3-img img{
+    object-fit: cover;
+    height: 250px;
+    border-radius: 7px;
+}
+.m3-text{
+    flex: 6;
+}
+.m3-text > h2{
+    margin-top: 0;
+    color: rgb(0, 90, 0);
+}
+.m3-text ul{
+    padding-left: 0;
+}
+
+.m3-text ul li{
+    margin: 5px;
+    background-color: rgb(255, 248, 237);
+    padding: 7px;
+    list-style: none;
+    border-left: 5px solid rgb(233, 147, 86);
+}
+.ft-container{
+    background-color: rgb(0, 61, 0);
+   text-align: center;
+    padding: 25px;
+}
+.ft-content {
+    display: flex;
+    color: white;
+     margin-bottom: 0;
+     justify-content: space-between      
+}
+.ft-text{
+    text-align: start;
+}
+.ft-text > h3>img{
+    width: 5%;
+}
+.ft-text > h3{
+    color: rgb(219, 166, 100);
+    font-size: 14px;
+    
+}
+.ft-text{
+    flex: 1;
+    padding-left: 60px;
+}
+.ft-text > p{
+    font-size: 8px;
+        line-height: 20px;
+}
+.ft-text > ul{
+    padding-left: 0;
+}
+.ft-text > ul > li{
+    list-style: none;
+     font-size: 10px;
+         line-height: 20px;
+}
+.ft-text > ul > li >a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    line-height: 20px;
+}
